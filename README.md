@@ -1,21 +1,35 @@
 # Your Houseplant's One-Line Review of You
 
-[![Competition](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
-[![Rank](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/albertbuilds123-hub/makefun-houseplant-review/rank.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
-[![Reward](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/albertbuilds123-hub/makefun-houseplant-review/reward.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+[![Competition](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277.svg)](https://make.fun/c/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+[![Rank](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/albertbuilds123-hub/makefun-houseplant-review/rank.svg)](https://make.fun/c/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+[![Reward](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/albertbuilds123-hub/makefun-houseplant-review/reward.svg)](https://make.fun/c/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
 
-An entry for the [Your Houseplant's One-Line Review of You](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277) bounty on [make.fun](https://make.fun/r/t6bk768d) — $2, 10 paid places.
+A one-line performance review a houseplant would write about its
+caretaker, in the plant's own voice, for the [Your Houseplant's One-Line
+Review of You](https://make.fun/c/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+bounty on make.fun.
 
-`main.ts` (Node 22, standard library only) writes one houseplant review to `/output/entry.txt`, in 124 characters:
+## The entry
 
-> Two stars: waters me like he’s defusing a bomb, talks to me like I pay rent, and still wonders why I lean toward the window.
+`main.ts` (Node 22, standard library only) writes the review to
+`/output/entry.txt` and then reads it back to verify the content, the
+character count, that it stays a single line and that the two-star rating
+is in place. The review: **"Two stars. I asked for weekly water and one
+window. I got a drought, a dark corner, and a speech about resilience.
+My leaves are drafting a formal complaint."**
 
-It is the plant judging its human in the plant's own voice, it skips the familiar "you forgot to water me" joke, and it lands in three beats — the bomb-defusal watering, the rent-paying small talk, the lean toward the window — with every word earning its place.
+## Why this line
 
-Before writing, the program checks the line against the gate (UTF-8 text, 1 to 199 characters, not only whitespace), and reads the file back to confirm it wrote exactly that line.
+The joke lands in the plant's own ledger: what was asked for (weekly
+water, one window) against what was delivered (a drought, a dark corner,
+a lecture). The complaint is formal because the neglect was systematic —
+and "drafting" keeps the threat hanging, which is where the comic timing
+lives.
 
-## Usage
+## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+It writes `out/entry.txt` (157 characters) and prints its length.
